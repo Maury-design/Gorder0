@@ -1,0 +1,66 @@
+package myerrors
+
+import (
+	"common/consts"
+	"fmt"
+	"github.com/pkg/errors"
+)
+
+type Error struct {
+	code int
+	msg  string
+	err  error
+}
+
+func New(code int) error {
+	return &Error{
+		code: code,
+	}
+}
+func NewWithError(code int, err error) error {
+	if err == nil {
+		return New(code)
+	}
+	return &Error{
+		err:  err,
+		code: code,
+	}
+}
+
+func NewWithMsgf(code int, format string, args ...any) error {
+	return &Error{
+		code: code,
+		msg:  fmt.Sprintf(format, args...),
+	}
+}
+func (e *Error) Error() string {
+	var msg string
+	if e.msg != "" {
+		msg = e.msg
+	} else {
+		msg = consts.ErrMsg[e.code]
+	}
+	return msg + "->" + e.err.Error()
+}
+
+func Errno(err error) int {
+	if err == nil {
+		return consts.ErrnoSuccess
+	}
+	targetError := &Error{}
+	if errors.As(err, &targetError) {
+		return targetError.code
+	}
+	return -1
+}
+
+func Output(err error) (int, string) {
+	if err == nil {
+		return consts.ErrnoSuccess, consts.ErrMsg[consts.ErrnoSuccess]
+	}
+	errno := Errno(err)
+	if errno == -1 {
+		return consts.ErrnoUnknownError, err.Error()
+	}
+	return errno, err.Error()
+}

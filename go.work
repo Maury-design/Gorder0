@@ -1,0 +1,9 @@
+go 1.22.12
+
+use (
+    ./internal/common
+    ./internal/order
+    ./internal/payment
+    ./internal/stock
+    ./internal/kitchen
+)

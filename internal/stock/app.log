@@ -1,0 +1,10 @@
+[0000]  INFO register to consul addr=127.0.0.1:5003 serviceName=stock
+[0000]  INFO Listening gRPC
+[0051] DEBUG Executing query query=CheckIfItemsInStock query_body=query.CheckIfItemsInStock{Items:[]*entity.ItemWithQuantity{(*entity.ItemWithQuantity)(0xc000308000), (*entity.ItemWithQuantity)(0xc000308030)}}
+[0051]  INFO redis_setnx cost=182 err=<nil> key=check_stockprod_RvDUaJo874jEoh_prod_Ru5AQHD9qmrOhh start=2025-04-22 14:02:50.5829063 +0800 CST m=+51.567837601 value=1
+[0052]  INFO mysql_success args=["prod_RvDUaJo874jEoh","prod_Ru5AQHD9qmrOhh"] cost_ms=47 method=BatchGetStockByID response=[]
+[0052]  INFO mysql_success args=["prod_RvDUaJo874jEoh","prod_Ru5AQHD9qmrOhh"] cost_ms=51 method=BatchGetStockByID response=[]
+[0053]  INFO mysql_success args=[{"ID":"prod_RvDUaJo874jEoh","Quantity":994},{"ID":"prod_Ru5AQHD9qmrOhh","Quantity":434}] cost_ms=170 method=BatchUpdateStockByID response=<nil>
+[0053]  INFO redis_del cost=186 err=<nil> key=check_stockprod_RvDUaJo874jEoh_prod_Ru5AQHD9qmrOhh start=2025-04-22 14:02:52.1583512 +0800 CST m=+53.143282501
+[0053]  INFO Query succeeded query=CheckIfItemsInStock query_body=query.CheckIfItemsInStock{Items:[]*entity.ItemWithQuantity{(*entity.ItemWithQuantity)(0xc000308000), (*entity.ItemWithQuantity)(0xc000308030)}}
+[0053]  INFO finished unary call with code OK grpc.code=OK grpc.method=CheckIfItemsInStock grpc.service=stockpb.stockService grpc.start_time=2025-04-22T14:02:50+08:00 grpc.time_ms=1778.659 peer.address=127.0.0.1:53396 span.kind=server system=grpc

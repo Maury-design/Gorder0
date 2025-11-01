@@ -1,0 +1,62 @@
+fallback-grpc-addr: 127.0.0.1:3030
+
+jaeger:
+  url: "http://127.0.0.1:14268/api/traces"
+
+consul:
+  http-addr: 127.0.0.1:8500
+
+order:
+  service-name: order
+  server-to-run: http
+  http-addr: 127.0.0.1:8282
+  grpc-addr: 127.0.0.1:5002
+
+stock:
+  service-name: stock
+  server-to-run: grpc
+  http-addr: 127.0.0.1:8283
+  grpc-addr: 127.0.0.1:5003
+
+payment:
+  service-name: payment
+  server-to-run: http
+  http-addr: 127.0.0.1:8284
+  grpc-addr: 127.0.0.1:5004
+kitchen:
+  service-name: kitchen
+
+
+rabbitmq:
+  host: 127.0.0.1
+  port: 5672
+  user: guest
+  password: guest
+  max-retry: 3
+
+mongo:
+  user: root
+  password: password
+  host: 127.0.0.1
+  port: 27017
+  db-name: "order"
+  coll-name: "order"
+
+redis:
+  local:
+    ip: 49.233.37.218
+    port: 6379
+    pool_size: 100
+    max_conn: 100
+    conn_timeout: 1000
+    read_timeout: 1000
+    write_timeout: 1000
+
+endpoint-stripe-secret: "${ENDPOINT_STRIPE_SECRET}"
+stripe-key: "${STRIPE_KEY}"
+mysql:
+  user: root
+  password: root
+  host: localhost
+  port: 3307
+  dbname: "gorder"

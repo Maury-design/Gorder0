@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GhostTextManager">
+    <option name="inputs">
+      <map>
+        <entry key="go: module ..\common listed in go.work file requires go &gt;= 1.22.12, but go.work lists go 1.22.0; to update it:&#10;&#9;go work use">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760593472630" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="replaced by C:\Users\24097\Desktop\gorder\internal\common这是哪里的东西">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760590657567" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="不够通俗，而且我还希望你能给我标注，引用项目内部的真实代码片段讲解">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761761893555" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="不要直接对话打出来，在代码框里贴出来并注释">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760600083437" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="为什么gomod还是很大片的爆红">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760591856871" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="你慢点，我有很多细节比较糊涂，比如他为什么又再decorator里弄了一个handler接口等等">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761808813288" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="关于DDD CQRS如何设计实现的再讲一下，用项目代码实际说明">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761806279469" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="再讲一下装饰器的实现，通俗且具体">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761807878011" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="在这个项目中，把它所有有关使用 0penTelemetry 和 Jaeger 进行分布式异步链路追踪，实现故障排查和性能瓶颈定位的代码贴出来并给我分析每一段代码的意思">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760596992829" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="帮我替换掉所有不正确的绝对路径">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760591501528" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="很好，关于此项目中的OpenTelemetry + JaegerRedis 懒加载工厂 + 分布式锁Kafka 事件流（下单→支付→确认→发货）这几个技术栈的运用我几乎是照搬的别人的代码，对于它们是什么，为什么，干了什么，怎么干的，非常模糊，在这方面需要你的帮助">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761761436685" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="我在我的简历中如下写到关于这个项目的经历：这是一个网页电商交易项目，基于DDD 架构+ CQRS 模式设计系统核心领域模型，提升系统扩展能力与模块协作的清晰度。基于装饰器模式封装业务核心逻辑处理器，构建统一装饰器生成工厂，添加链式功能模块（如日志、指标），使用泛型接口注册，实现功能模块的解耦与复用。&#10;使用Consul进行服务注册和发现，使用0penTelemetry和Jaeger 进行分布式异步链路追踪，实现故障排查和性能瓶颈定位。&#10;构建基于Redis 的懒加载单例工厂，按需管理多实例连接，结合分布式锁机制，保障订单、库存等关键资源在高并发场景下的数据一致性与并发安全。&#10;使用kafka异步处理支付相关事件，实现下单→ 支付→ 确认→ 发货等环节的解耦，提升系统吞吐能力。&#10;现在请你根据我的项目经历描述，帮我复习这些技术栈的要点，实现方式，被面试官提问时我希望能做到清晰明了的告诉他这个项目的设计思路，以及如何做到的，简而言之，帮我准备我在面试中如何应对面试官关于这个项目的提问">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761761014056" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="我打算从一个功能的完整实现来体现DDD和CQRS，例如，我们用order服务里面的create_order和get_customer_order来举例">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761806699526" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="整理一下你贴代码的格式，通过代码加注释的形式展示在对话中">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760599928356" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="结合我的项目给我通俗讲讲领域模型">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761824175209" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="给我讲讲他是如何使用 Consul 进行服务注册和发现，使用 0penTelemetry 和 Jaeger 进行分布式异步链路追踪，实现故障排查和性能瓶颈定位的通俗易懂一点">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="2.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760596704253" />
+                  <option value="1760596283964" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="继续啊">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761762056986" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="这是什么">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1760594679942" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+        <entry key="重点讲讲Redis在这个项目中的使用">
+          <value>
+            <GhostTextMetaData>
+              <option name="count" value="1.0" />
+              <option name="timestamps">
+                <list>
+                  <option value="1761824408342" />
+                </list>
+              </option>
+            </GhostTextMetaData>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
